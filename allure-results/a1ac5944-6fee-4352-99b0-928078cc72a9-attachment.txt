@@ -1,0 +1,3 @@
+[ { field: 'email', message: 'has already been taken' } ]
+status code is 422
+status text is Unprocessable Entity

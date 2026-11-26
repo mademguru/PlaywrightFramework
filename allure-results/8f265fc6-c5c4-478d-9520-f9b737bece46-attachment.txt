@@ -1,0 +1,9 @@
+{
+  id: 8716986,
+  name: 'udaySS',
+  email: 'uday123SS@pw.com',
+  gender: 'male',
+  status: 'inactive'
+}
+status code is 201
+status text is Created

@@ -1,0 +1,8 @@
+{
+  id: 8705969,
+  name: 'Diya Singh',
+  email: 'diya_singh_2400@kulkarni.example',
+  gender: 'female',
+  status: 'inactive'
+}
+status code is 200

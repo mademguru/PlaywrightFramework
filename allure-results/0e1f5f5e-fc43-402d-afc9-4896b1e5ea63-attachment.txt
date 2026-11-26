@@ -1,0 +1,3 @@
+AUTH header is {"Authentication":"Bearer gorest_DlPQbzG1Rlmi4C4aqmOqvRGJh7fKdtA4wZSa6d72LnR1HEm8h"}
+base url is https://www.gorest.co.in/
+URI is https://www.gorest.co.in//public/v2/users

@@ -1,0 +1,9 @@
+{
+  id: 8716989,
+  name: 'uday101',
+  email: 'automation_1795052018291@open.com',
+  gender: 'male',
+  status: 'inactive'
+}
+status code is 200
+status text is OK

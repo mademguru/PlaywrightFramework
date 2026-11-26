@@ -1,0 +1,14 @@
+[
+    {
+        "username":"wrong@opencart.com",
+        "password":"wrong@123"
+    },
+    {
+        "username":"wrong@opencart.com",
+        "password":"  "
+    },
+    {
+        "username":"wrong@opencart.com",
+        "password":"wrong!2345"
+    }
+]

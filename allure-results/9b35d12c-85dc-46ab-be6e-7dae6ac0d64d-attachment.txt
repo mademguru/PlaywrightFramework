@@ -1,0 +1,2 @@
+{ message: 'Resource not found' }
+status code is 404

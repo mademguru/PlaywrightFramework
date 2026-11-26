@@ -1,0 +1,2 @@
+base url is https://www.gorest.co.in/
+URI is https://www.gorest.co.in/public/v2/users
