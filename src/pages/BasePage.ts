@@ -11,6 +11,7 @@ export class BasePage {
     protected readonly footerLinks: Locator;
     protected readonly currency: Locator;
     protected readonly cartButton: Locator;
+    protected readonly productButton:Locator;
 
     constructor(page: Page) {
         this.page = page;
@@ -20,6 +21,7 @@ export class BasePage {
         this.currency = page.locator(`#form-currency`);
         this.footerLinks = page.locator(`footer a`);
         this.cartButton = page.locator(`div#cart button`);
+        this.productButton = page.locator(`div#cart button`);
 
     }
 
@@ -62,6 +64,10 @@ export class BasePage {
             fullPage:true,
             path:`reports/screenshot/${name}.png`
         })
+    }
+
+    async tearDown(){
+        await this.page.close();
     }
 
 
