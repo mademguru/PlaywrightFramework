@@ -53,6 +53,9 @@ export class BasePage {
     async waitForpageLoad(){
         await this.page.waitForLoadState('load');
     }
+     async waitForpageLoadState(){
+        await this.page.waitForLoadState('load');
+    }
 
     async takeScreenshot(name:string){
         return await this.page.screenshot({
