@@ -8,7 +8,8 @@ export class HomePage extends BasePage {
     private readonly logoutLink: Locator;
     private readonly headers: Locator;
     private readonly username:Locator;
-    private readonly password:Locator
+    private readonly password:Locator;
+    private readonly homelogo:Locator;
 
 
 
