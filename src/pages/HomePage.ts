@@ -8,6 +8,7 @@ export class HomePage extends BasePage {
     private readonly logoutLink: Locator;
     private readonly headers: Locator;
     private readonly username:Locator;
+    private readonly password:Locator
 
 
 
@@ -17,6 +18,7 @@ export class HomePage extends BasePage {
         this.logoutLink = page.getByRole('link', { name: 'Logout' });
         this.headers = page.getByRole('heading', { level: 2 });
         this.username=page.getByRole('link', {name:'username'});
+        this.password=page.getByRole('link', {name:'password'})
     }
 
 
